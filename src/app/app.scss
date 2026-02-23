@@ -1,0 +1,99 @@
+/* Full screen background - white */
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: white;  /* Full page white */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Calculator container - colored/glass */
+.calculator {
+  width: 340px;
+  padding: 20px;
+  border-radius: 20px;
+  
+  /* Colored calculator - glass/frosted look */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Display Screen - always white */
+.calculator input {
+  width: 100%;
+  height: 60px;
+  border-radius: 12px;
+  border: none;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 24px;
+  text-align: right;
+  background: white;  /* Display screen white */
+  color: black;
+  outline: none;
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  
+}
+
+/* Default Buttons */
+button {
+  height: 55px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: rgba(100, 100, 100, 0.15);
+  background-color: white;
+  color: black;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  transform: translateY(-2px);
+  background: rgba(100, 100, 100, 0.3);
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operator Buttons (+, -, *, /) */
+button.operator {
+  background: #ff8c00;
+  color: white;
+}
+
+button.operator:hover {
+  background: #ff6a00;
+}
+
+/* Equal Button (=) */
+button.equal {
+  background: #00c853;
+  color: white;
+}
+
+button.equal:hover {
+  background: #00b248;
+}
+
+/* Clear Button (C) */
+button.clear {
+  background: #ff3d00;
+  color: white;
+}
+
+button.clear:hover {
+  background: #e63600;
+}
